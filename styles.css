@@ -4107,7 +4107,7 @@ top: 100%;
   }
 
   .tech {
-    --gap-top: calc(100px * var(--k));
+    --gap-top: calc(80px * var(--k));
     margin-top: 0;
     padding-top: var(--gap-top);
     min-height: calc(814px * var(--k));
