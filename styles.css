@@ -4389,7 +4389,7 @@ top: 100%;
     height: calc(472px * var(--k));
   }
   .step {
-    height: calc(84px * var(--k));
+    height: calc(90px * var(--k));
     overflow: hidden;
   }
   .step--1 { top: calc(167px * var(--k)); }
@@ -4399,7 +4399,7 @@ top: 100%;
   .step__line { width: 100%; }
   .step__num {
     width: calc(167px * var(--k));
-    font-size: 150px;
+    font-size: 148px;
     line-height: 120px;
     position: relative;
 
@@ -4409,7 +4409,7 @@ top: 100%;
   .step__text { font-size: 16px; line-height: 1.5; }
   .steps__btn {
     left: calc(615px * var(--k));
-    top: calc(680px * var(--k));
+    top: calc(686px * var(--k));
     width: calc(236px * var(--k));
     height: 44px;
     font-size: 16px;
