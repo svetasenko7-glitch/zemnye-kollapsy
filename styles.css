@@ -4389,7 +4389,7 @@ top: 100%;
     height: calc(472px * var(--k));
   }
   .step {
-    height: calc(71px * var(--k));
+    height: calc(84px * var(--k));
     overflow: hidden;
   }
   .step--1 { top: calc(167px * var(--k)); }
@@ -4399,8 +4399,8 @@ top: 100%;
   .step__line { width: 100%; }
   .step__num {
     width: calc(167px * var(--k));
-    font-size: 136px;
-    line-height: 104px;
+    font-size: 150px;
+    line-height: 120px;
     position: relative;
 
   }
