@@ -4110,7 +4110,7 @@ top: 100%;
     --gap-top: calc(80px * var(--k));
     margin-top: 0;
     padding-top: var(--gap-top);
-    min-height: calc(814px * var(--k));
+    min-height: calc(820px * var(--k));
   }
 
   .steps {
@@ -4367,7 +4367,7 @@ top: 100%;
   .tech__btn {
     position: absolute;
     left: calc(603px * var(--k));
-    top: calc(670px * var(--k));
+    top: calc(680px * var(--k));
     width: calc(219px * var(--k));
     height: 44px;
     font-size: 15px;
