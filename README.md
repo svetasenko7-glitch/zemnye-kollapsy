@@ -1,5 +1,4 @@
-#Квантовые экспедиции в катастрофы
-assets/hero.jpg
+![Лендинг о квантовом перемещении в катастрофы](assets/hero.jpg)
 
 сайт ↗ _(ссылка появится после публикации)<br>
 [фигма ↗](https://www.figma.com/design/V0N4XNAcoEmlWTUDisfRGP/%D0%9B%D0%B0-%D0%BB%D0%B0-%D0%BB%D1%8D%D0%BD%D0%B4%D0%BE%D1%81?node-id=0-1&t=kS6dqbd3xVu2vU7w-1)
