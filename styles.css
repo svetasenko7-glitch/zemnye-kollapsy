@@ -4153,7 +4153,7 @@ top: 100%;
     margin-top: 0;
     padding-top: var(--gap-top);
     height: auto;
-    min-height: calc(760px * var(--k));
+    min-height: calc(700px * var(--k));
   }
 
   .sec-gap-box {
@@ -4568,7 +4568,7 @@ top: 100%;
   .o8__side--r { right: 0; width: calc(46px * var(--k)); }
   .o8__rad {
     left: calc(1002px * var(--k));
-    top: calc(586px * var(--k));
+    top: calc(516px * var(--k));
     width: calc(116px * var(--k));
   }
 
