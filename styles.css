@@ -4168,7 +4168,7 @@ top: 100%;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    padding: calc(34px * var(--k)) calc(50px * var(--k)) 0;
+    padding: calc(18px * var(--k)) calc(50px * var(--k)) 0;
   }
 
   .hero__label { margin: 0; line-height: 20px; }
@@ -4399,7 +4399,7 @@ top: 100%;
   .step__line { width: 100%; }
   .step__num {
     width: calc(167px * var(--k));
-    font-size: 144px;
+    font-size: 142px;
     line-height: 120px;
     position: relative;
 
