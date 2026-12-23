@@ -4141,7 +4141,7 @@ top: 100%;
   }
 
   .foot {
-    --gap-top: calc(83px * var(--k));
+    --gap-top: calc(113px * var(--k));
     margin-top: 0;
     padding-top: var(--gap-top);
     height: auto;
