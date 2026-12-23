@@ -4472,7 +4472,7 @@ top: 100%;
   .rv-card__text { font-size: 16px; line-height: 1.4; }
 
   .reviews__more-wrap {
-    margin-left: calc(678px * var(--k));
+    margin-left: calc(684px * var(--k));
     padding-left: 0;
     margin-top: calc(25px * var(--k));
     justify-content: flex-start;
