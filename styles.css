@@ -3333,7 +3333,7 @@ top: 100%;
 
   .o8__note {
     margin-top: 28px;
-    max-width: none;
+    max-width: calc(100% - 20px);
     font-size: 14px;
   }
 
