@@ -4117,11 +4117,11 @@ top: 100%;
     --gap-top: calc(28px * var(--k));
     margin-top: 0;
     padding-top: var(--gap-top);
-    min-height: calc(821px * var(--k));
+    min-height: calc(841px * var(--k));
   }
 
   .geo {
-    --gap-top: calc(20px * var(--k));
+    --gap-top: calc(60px * var(--k));
     margin-top: 0;
     padding-top: var(--gap-top);
     min-height: calc(1062px * var(--k));
@@ -4129,7 +4129,7 @@ top: 100%;
 
   .reviews {
     margin-top: 0;
-    padding: calc(15px * var(--k)) calc(54px * var(--k)) 0 calc(44px * var(--k));
+    padding: calc(80px * var(--k)) calc(54px * var(--k)) 0 calc(44px * var(--k));
   }
 
   .faq {
@@ -4389,13 +4389,13 @@ top: 100%;
     height: calc(472px * var(--k));
   }
   .step {
-    height: calc(90px * var(--k));
+    height: calc(98px * var(--k));
     overflow: hidden;
   }
   .step--1 { top: calc(167px * var(--k)); }
-  .step--2 { top: calc(302px * var(--k)); }
-  .step--3 { top: calc(437px * var(--k)); }
-  .step--4 { top: calc(574px * var(--k)); }
+  .step--2 { top: calc(322px * var(--k)); }
+  .step--3 { top: calc(477px * var(--k)); }
+  .step--4 { top: calc(634px * var(--k)); }
   .step__line { width: 100%; }
   .step__num {
     width: calc(167px * var(--k));
@@ -4409,7 +4409,7 @@ top: 100%;
   .step__text { font-size: 16px; line-height: 1.5; }
   .steps__btn {
     left: calc(615px * var(--k));
-    top: calc(696px * var(--k));
+    top: calc(760px * var(--k));
     width: calc(236px * var(--k));
     height: 44px;
     font-size: 16px;
@@ -4429,7 +4429,7 @@ top: 100%;
     top: calc(195px * var(--k));
     gap: calc(15px * var(--k));
   }
-  .geo .filter { width: calc(315px * var(--k)); }
+  .geo .filter { width: calc(335px * var(--k)); }
   .geo .filter__toggle { height: calc(43px * var(--k)); }
   .geo__map {
     left: calc(49px * var(--k));
