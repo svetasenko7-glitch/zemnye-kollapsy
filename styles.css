@@ -4141,7 +4141,7 @@ top: 100%;
   }
 
   .foot {
-    --gap-top: calc(113px * var(--k));
+    --gap-top: calc(143px * var(--k));
     margin-top: 0;
     padding-top: var(--gap-top);
     height: auto;
@@ -4153,7 +4153,7 @@ top: 100%;
     margin-top: 0;
     padding-top: var(--gap-top);
     height: auto;
-    min-height: calc(730px * var(--k));
+    min-height: calc(746px * var(--k));
   }
 
   .sec-gap-box {
@@ -4542,7 +4542,7 @@ top: 100%;
     column-gap: calc(52.1px * var(--k));
     align-items: stretch;
   }
-  .o8__panel { width: 100%; height: calc(294px * var(--k)); padding-top: calc(51px * var(--k)); }
+  .o8__panel { width: 100%; height: calc(320px * var(--k)); padding-top: calc(51px * var(--k)); }
   .o8__value { font-size: 132px; position: relative; left: -3px; }
   .o8__mem { align-items: flex-end; gap: calc(15px * var(--k)); position: relative; top: 2px; }
   .o8__mem-num { font-size: 132px; position: relative; left: calc(-4px * var(--k)); }
@@ -4551,7 +4551,7 @@ top: 100%;
   .o8__or { font-size: 16px; }
   .o8__btn {
     left: calc(451px * var(--k));
-    top: calc(456px * var(--k));
+    top: calc(480px * var(--k));
     width: calc(656px * var(--k));
     height: 44px;
     font-size: 16px;
@@ -4568,7 +4568,7 @@ top: 100%;
   .o8__side--r { right: 0; width: calc(46px * var(--k)); }
   .o8__rad {
     left: calc(1002px * var(--k));
-    top: calc(516px * var(--k));
+    top: calc(546px * var(--k));
     width: calc(116px * var(--k));
   }
 
