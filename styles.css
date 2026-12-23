@@ -4382,7 +4382,7 @@ top: 100%;
                 opacity .6s ease .5s, transform .6s ease .5s;
   }
 
-  .steps__circle {
+  .steps__circle { 
     left: calc(37px * var(--k));
     top: calc(78px * var(--k));
     width: calc(472px * var(--k));
