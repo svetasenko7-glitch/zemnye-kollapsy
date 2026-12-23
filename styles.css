@@ -4129,7 +4129,7 @@ top: 100%;
 
   .reviews {
     margin-top: 0;
-    padding: calc(80px * var(--k)) calc(54px * var(--k)) 0 calc(44px * var(--k));
+    padding: calc(120px * var(--k)) calc(54px * var(--k)) 0 calc(44px * var(--k));
   }
 
   .faq {
@@ -4347,7 +4347,7 @@ top: 100%;
   .tech__img--1, .tech__img--2 { top: calc(206px * var(--k)); height: calc(290px * var(--k)); }
   .tech__img--3, .tech__img--4 { top: calc(356px * var(--k)); height: calc(292px * var(--k)); }
   .tech__card--1, .tech__card--2 { top: calc(206px * var(--k)); }
-  .tech__card--3, .tech__card--4 { top: calc(498px * var(--k)); height: calc(150px * var(--k)); padding-left: calc(30px * var(--k)); }
+  .tech__card--3, .tech__card--4 { top: calc(498px * var(--k)); height: calc(160px * var(--k)); padding-left: calc(30px * var(--k)); }
   .tech__card { padding-top: calc(24px * var(--k)); padding-left: calc(26px * var(--k)); }
   .tech__card-title {
     font-size: 20px;
@@ -4361,7 +4361,7 @@ top: 100%;
   .tech__card-text { font-size: 16px; line-height: 1.5; }
   .tech__card--1 .tech__card-text { max-width: 261px; }
   .tech__card--2 .tech__card-text { max-width: 245px; }
-  .tech__card--3 .tech__card-text { max-width: 257px; }
+  .tech__card--3 .tech__card-text { max-width: 297px; }
   .tech__card--4 .tech__card-text { max-width: 268px; }
 
   .tech__btn {
@@ -4399,7 +4399,7 @@ top: 100%;
   .step__line { width: 100%; }
   .step__num {
     width: calc(167px * var(--k));
-    font-size: 148px;
+    font-size: 144px;
     line-height: 120px;
     position: relative;
 
